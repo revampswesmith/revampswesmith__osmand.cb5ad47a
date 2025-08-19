@@ -1,0 +1,13 @@
+{
+    "benchmark": "Osmand",
+    "passed_tests": [
+        "testLookupAddress",
+        "testConstructor0"
+    ],
+    "total_tests": 3,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/Osmand/build/libs/Osmand-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/Osmand/stats",
+    "failed": [
+        "testDoInBackground"
+    ]
+}
